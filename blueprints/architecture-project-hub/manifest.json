@@ -1,0 +1,95 @@
+{
+  "slug": "architecture-project-hub",
+  "version": 1,
+  "kind": "react_tsx",
+  "entry": "App.tsx",
+  "category": "operations",
+  "industries": [
+    "architecture",
+    "real estate",
+    "construction",
+    "design studios"
+  ],
+  "title": {
+    "en": "Project & Budget Delivery Hub",
+    "es": "Centro de Proyectos y Presupuestos"
+  },
+  "description": {
+    "en": "Project timelines, budget burn tracking, change orders/RFIs, client read-only view, and SharePoint/Drive document search.",
+    "es": "Cronogramas de obra, control presupuestal, órdenes de cambio, vista de cliente y búsqueda en SharePoint y Drive."
+  },
+  "locales": [
+    "en",
+    "es"
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "modules": [
+    "projects",
+    "timeline",
+    "budget",
+    "requests",
+    "files"
+  ],
+  "hasCompanyConfig": false,
+  "dbTables": [],
+  "connectors": [
+    "gmail",
+    "google_drive",
+    "outlook",
+    "sharepoint"
+  ],
+  "companyBrain": true,
+  "lines": 1418,
+  "bytes": 53227,
+  "screenshots": {
+    "desktop-dark": "screenshots/desktop-dark.png",
+    "desktop-light": "screenshots/desktop-light.png",
+    "mobile-dark": "screenshots/mobile-dark.png",
+    "mobile-light": "screenshots/mobile-light.png"
+  },
+  "outline": [
+    {
+      "line": 53,
+      "kind": "component",
+      "name": "Link"
+    },
+    {
+      "line": 166,
+      "kind": "component",
+      "name": "Toolbar"
+    },
+    {
+      "line": 245,
+      "kind": "component",
+      "name": "Drawer"
+    },
+    {
+      "line": 362,
+      "kind": "component",
+      "name": "Access"
+    },
+    {
+      "line": 580,
+      "kind": "component",
+      "name": "Elevation"
+    },
+    {
+      "line": 738,
+      "kind": "component",
+      "name": "Timeline"
+    },
+    {
+      "line": 804,
+      "kind": "component",
+      "name": "PathList"
+    },
+    {
+      "line": 822,
+      "kind": "entrypoint",
+      "name": "Studio"
+    }
+  ]
+}

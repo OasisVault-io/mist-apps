@@ -1,0 +1,75 @@
+{
+  "slug": "ecommerce-command-center",
+  "version": 1,
+  "kind": "react_tsx",
+  "entry": "App.tsx",
+  "category": "ecommerce",
+  "industries": [
+    "dtc retail",
+    "marketplace sellers",
+    "omnichannel"
+  ],
+  "title": {
+    "en": "E-Commerce Command Center",
+    "es": "Centro de Control E-Commerce"
+  },
+  "description": {
+    "en": "Multi-channel orders (Shopify, Mercado Libre, Stripe), stock cover, refund/dispute tracker, shared restock checklist, and margin simulator.",
+    "es": "Pedidos multicanal (Shopify, Mercado Libre, Stripe), cobertura de stock, reembolsos, lista de reabastecimiento y simulador de margen."
+  },
+  "locales": [
+    "en",
+    "es"
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "modules": [
+    "overview",
+    "orders",
+    "inventory",
+    "restock",
+    "simulator"
+  ],
+  "hasCompanyConfig": false,
+  "dbTables": [
+    "restocks"
+  ],
+  "connectors": [
+    "mercado_libre",
+    "shopify",
+    "stripe"
+  ],
+  "companyBrain": false,
+  "lines": 1005,
+  "bytes": 40476,
+  "screenshots": {
+    "desktop-dark": "screenshots/desktop-dark.png",
+    "desktop-light": "screenshots/desktop-light.png",
+    "mobile-dark": "screenshots/mobile-dark.png",
+    "mobile-light": "screenshots/mobile-light.png"
+  },
+  "outline": [
+    {
+      "line": 36,
+      "kind": "component",
+      "name": "ThemeButton"
+    },
+    {
+      "line": 152,
+      "kind": "component",
+      "name": "Slider"
+    },
+    {
+      "line": 420,
+      "kind": "component",
+      "name": "Product"
+    },
+    {
+      "line": 487,
+      "kind": "entrypoint",
+      "name": "Commerce"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "slug": "support-helpdesk-ticketing",
+  "version": 1,
+  "kind": "react_tsx",
+  "entry": "App.tsx",
+  "category": "support",
+  "industries": [
+    "saas",
+    "customer care",
+    "internal IT",
+    "ecommerce"
+  ],
+  "title": {
+    "en": "Customer Support & SLA Helpdesk",
+    "es": "Mesa de Ayuda y Tickets SLA"
+  },
+  "description": {
+    "en": "Shared ticket queue, SLA timers, threaded replies, macros, and support analytics.",
+    "es": "Cola compartida de tickets, temporizadores SLA, conversaciones, respuestas rápidas y analítica de soporte."
+  },
+  "locales": [
+    "en",
+    "es"
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "modules": [
+    "queue",
+    "tickets",
+    "conversation",
+    "analytics",
+    "directory"
+  ],
+  "hasCompanyConfig": true,
+  "dbTables": [
+    "tickets"
+  ],
+  "connectors": [
+    "gmail",
+    "notion",
+    "outlook",
+    "shopify",
+    "slack",
+    "stripe"
+  ],
+  "companyBrain": true,
+  "lines": 1885,
+  "bytes": 66719,
+  "screenshots": {
+    "desktop-dark": "screenshots/desktop-dark.png",
+    "desktop-light": "screenshots/desktop-light.png",
+    "mobile-dark": "screenshots/mobile-dark.png",
+    "mobile-light": "screenshots/mobile-light.png"
+  },
+  "outline": [
+    {
+      "line": 6,
+      "kind": "config",
+      "name": "COMPANY_CONFIG"
+    },
+    {
+      "line": 387,
+      "kind": "component",
+      "name": "IconButton"
+    },
+    {
+      "line": 411,
+      "kind": "component",
+      "name": "Modal"
+    },
+    {
+      "line": 452,
+      "kind": "component",
+      "name": "Editor"
+    },
+    {
+      "line": 537,
+      "kind": "component",
+      "name": "SearchBox"
+    },
+    {
+      "line": 568,
+      "kind": "component",
+      "name": "Avatar"
+    },
+    {
+      "line": 575,
+      "kind": "component",
+      "name": "Stats"
+    },
+    {
+      "line": 593,
+      "kind": "component",
+      "name": "Lookup"
+    },
+    {
+      "line": 716,
+      "kind": "component",
+      "name": "Shell"
+    },
+    {
+      "line": 1054,
+      "kind": "component",
+      "name": "Due"
+    },
+    {
+      "line": 1068,
+      "kind": "component",
+      "name": "TicketForm"
+    },
+    {
+      "line": 1171,
+      "kind": "component",
+      "name": "Conversation"
+    },
+    {
+      "line": 1402,
+      "kind": "component",
+      "name": "Analytics"
+    },
+    {
+      "line": 1443,
+      "kind": "entrypoint",
+      "name": "App"
+    }
+  ]
+}

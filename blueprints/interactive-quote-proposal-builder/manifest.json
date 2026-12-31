@@ -1,0 +1,68 @@
+{
+  "slug": "interactive-quote-proposal-builder",
+  "version": 1,
+  "kind": "react_tsx",
+  "entry": "App.tsx",
+  "category": "sales",
+  "industries": [
+    "b2b services",
+    "agencies",
+    "retail rollouts",
+    "wholesale"
+  ],
+  "title": {
+    "en": "Quote & Proposal Builder",
+    "es": "Cotizador y Generador de Propuestas"
+  },
+  "description": {
+    "en": "Interactive package & add-on pricing with automatic volume tiers, internal margin guardrails, printable client view, and saved proposals.",
+    "es": "Cotizador interactivo con paquetes, extras, descuentos por volumen, control de márgenes, vista de cliente imprimible y propuestas guardadas."
+  },
+  "locales": [
+    "en",
+    "es"
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "modules": [
+    "builder",
+    "catalog",
+    "client-view",
+    "proposals"
+  ],
+  "hasCompanyConfig": false,
+  "dbTables": [
+    "proposals"
+  ],
+  "connectors": [
+    "stripe"
+  ],
+  "companyBrain": false,
+  "lines": 818,
+  "bytes": 33670,
+  "screenshots": {
+    "desktop-dark": "screenshots/desktop-dark.png",
+    "desktop-light": "screenshots/desktop-light.png",
+    "mobile-dark": "screenshots/mobile-dark.png",
+    "mobile-light": "screenshots/mobile-light.png"
+  },
+  "outline": [
+    {
+      "line": 29,
+      "kind": "component",
+      "name": "ThemeButton"
+    },
+    {
+      "line": 211,
+      "kind": "component",
+      "name": "CoverArt"
+    },
+    {
+      "line": 239,
+      "kind": "entrypoint",
+      "name": "Proposal"
+    }
+  ]
+}

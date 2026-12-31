@@ -1,0 +1,230 @@
+{
+  "slug": "team-projects-workspace",
+  "version": 1,
+  "kind": "react_tsx",
+  "entry": "App.tsx",
+  "category": "projects",
+  "industries": [
+    "product teams",
+    "agencies",
+    "software",
+    "operations"
+  ],
+  "title": {
+    "en": "Team Projects Workspace",
+    "es": "Espacio de Proyectos de Equipo"
+  },
+  "description": {
+    "en": "Kanban board, task list, timeline/calendar, team discussions, recurring check-ins, and document hub with Mist DB persistence.",
+    "es": "Tablero Kanban, lista de tareas, calendario, discusiones, check-ins y centro de documentos con persistencia en Mist DB."
+  },
+  "locales": [
+    "en",
+    "es"
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "modules": [
+    "board",
+    "list",
+    "calendar",
+    "messages",
+    "checkins",
+    "docs",
+    "projects",
+    "people",
+    "settings"
+  ],
+  "hasCompanyConfig": true,
+  "dbTables": [
+    "cards",
+    "checkins",
+    "columns",
+    "comments",
+    "links",
+    "posts",
+    "projects"
+  ],
+  "connectors": [],
+  "companyBrain": true,
+  "lines": 4528,
+  "bytes": 123085,
+  "screenshots": {
+    "basecamp-hub-desktop": "screenshots/basecamp-hub-desktop.png",
+    "board-desktop-dark": "screenshots/board-desktop-dark.png",
+    "board-desktop-light": "screenshots/board-desktop-light.png",
+    "board-mobile-dark": "screenshots/board-mobile-dark.png",
+    "board-mobile-light": "screenshots/board-mobile-light.png",
+    "calendar-desktop": "screenshots/calendar-desktop.png",
+    "card-detail-desktop": "screenshots/card-detail-desktop.png"
+  },
+  "outline": [
+    {
+      "line": 64,
+      "kind": "config",
+      "name": "COMPANY_CONFIG"
+    },
+    {
+      "line": 994,
+      "kind": "entrypoint",
+      "name": "App"
+    },
+    {
+      "line": 1048,
+      "kind": "component",
+      "name": "Portrait"
+    },
+    {
+      "line": 1108,
+      "kind": "component",
+      "name": "Faces"
+    },
+    {
+      "line": 1124,
+      "kind": "component",
+      "name": "Art"
+    },
+    {
+      "line": 1214,
+      "kind": "component",
+      "name": "Header"
+    },
+    {
+      "line": 1284,
+      "kind": "component",
+      "name": "ProjectBar"
+    },
+    {
+      "line": 1362,
+      "kind": "component",
+      "name": "WorkspaceView"
+    },
+    {
+      "line": 1458,
+      "kind": "component",
+      "name": "Label"
+    },
+    {
+      "line": 1463,
+      "kind": "component",
+      "name": "PriorityPill"
+    },
+    {
+      "line": 1474,
+      "kind": "component",
+      "name": "Due"
+    },
+    {
+      "line": 1483,
+      "kind": "component",
+      "name": "LaneIcon"
+    },
+    {
+      "line": 1488,
+      "kind": "component",
+      "name": "Move"
+    },
+    {
+      "line": 1507,
+      "kind": "component",
+      "name": "Tile"
+    },
+    {
+      "line": 1552,
+      "kind": "component",
+      "name": "Board"
+    },
+    {
+      "line": 1693,
+      "kind": "component",
+      "name": "TaskList"
+    },
+    {
+      "line": 1781,
+      "kind": "component",
+      "name": "Schedule"
+    },
+    {
+      "line": 1886,
+      "kind": "component",
+      "name": "Panels"
+    },
+    {
+      "line": 1966,
+      "kind": "component",
+      "name": "Projects"
+    },
+    {
+      "line": 2016,
+      "kind": "component",
+      "name": "People"
+    },
+    {
+      "line": 2045,
+      "kind": "component",
+      "name": "DeleteButton"
+    },
+    {
+      "line": 2080,
+      "kind": "component",
+      "name": "Settings"
+    },
+    {
+      "line": 2172,
+      "kind": "component",
+      "name": "ProjectEditor"
+    },
+    {
+      "line": 2255,
+      "kind": "component",
+      "name": "LaneEditor"
+    },
+    {
+      "line": 2323,
+      "kind": "component",
+      "name": "Filters"
+    },
+    {
+      "line": 2383,
+      "kind": "component",
+      "name": "CardEditor"
+    },
+    {
+      "line": 2549,
+      "kind": "component",
+      "name": "Rich"
+    },
+    {
+      "line": 2570,
+      "kind": "component",
+      "name": "Details"
+    },
+    {
+      "line": 2669,
+      "kind": "component",
+      "name": "Byline"
+    },
+    {
+      "line": 2686,
+      "kind": "component",
+      "name": "Thread"
+    },
+    {
+      "line": 2824,
+      "kind": "component",
+      "name": "Hub"
+    },
+    {
+      "line": 3064,
+      "kind": "component",
+      "name": "DocLink"
+    },
+    {
+      "line": 3095,
+      "kind": "component",
+      "name": "Documents"
+    }
+  ]
+}

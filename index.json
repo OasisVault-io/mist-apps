@@ -1,0 +1,695 @@
+{
+  "schemaVersion": 1,
+  "repository": "OasisVault-io/mist-apps",
+  "license": "MIT",
+  "blueprints": [
+    {
+      "slug": "agent-ready-sales-crm",
+      "category": "crm",
+      "industries": [
+        "b2b sales",
+        "brokerages",
+        "account teams"
+      ],
+      "title": {
+        "en": "Sales Pipeline CRM",
+        "es": "CRM de Pipeline Comercial"
+      },
+      "description": {
+        "en": "Interactive deal pipeline, conversion funnel, activity log, weighted forecast, and Gmail/Outlook/Calendar/Zoho/Sheets sync.",
+        "es": "Pipeline interactivo de oportunidades, embudo de conversión, bitácora, pronóstico y sincronización con correo, calendario y CRM."
+      },
+      "kind": "react_tsx",
+      "path": "blueprints/agent-ready-sales-crm/App.tsx",
+      "manifestPath": "blueprints/agent-ready-sales-crm/manifest.json",
+      "hasCustomizationGuide": false,
+      "hasCompanyConfig": false,
+      "modules": [
+        "pipeline",
+        "deals",
+        "conversion",
+        "activity"
+      ],
+      "dbTables": [],
+      "connectors": [
+        "gmail",
+        "google_calendar",
+        "google_sheets",
+        "outlook",
+        "zoho"
+      ],
+      "companyBrain": true,
+      "locales": [
+        "en",
+        "es"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "lines": 1408,
+      "bytes": 52351
+    },
+    {
+      "slug": "architecture-project-hub",
+      "category": "operations",
+      "industries": [
+        "architecture",
+        "real estate",
+        "construction",
+        "design studios"
+      ],
+      "title": {
+        "en": "Project & Budget Delivery Hub",
+        "es": "Centro de Proyectos y Presupuestos"
+      },
+      "description": {
+        "en": "Project timelines, budget burn tracking, change orders/RFIs, client read-only view, and SharePoint/Drive document search.",
+        "es": "Cronogramas de obra, control presupuestal, órdenes de cambio, vista de cliente y búsqueda en SharePoint y Drive."
+      },
+      "kind": "react_tsx",
+      "path": "blueprints/architecture-project-hub/App.tsx",
+      "manifestPath": "blueprints/architecture-project-hub/manifest.json",
+      "hasCustomizationGuide": false,
+      "hasCompanyConfig": false,
+      "modules": [
+        "projects",
+        "timeline",
+        "budget",
+        "requests",
+        "files"
+      ],
+      "dbTables": [],
+      "connectors": [
+        "gmail",
+        "google_drive",
+        "outlook",
+        "sharepoint"
+      ],
+      "companyBrain": true,
+      "locales": [
+        "en",
+        "es"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "lines": 1418,
+      "bytes": 53227
+    },
+    {
+      "slug": "booking-clinic-scheduler",
+      "category": "scheduling",
+      "industries": [
+        "clinics",
+        "salons",
+        "field services",
+        "consulting"
+      ],
+      "title": {
+        "en": "Appointments & Services Scheduler",
+        "es": "Agenda de Citas y Servicios"
+      },
+      "description": {
+        "en": "Multi-provider day/week calendar, booking intake, service catalog, waitlist, and client directory.",
+        "es": "Calendario multi-proveedor, registro de citas, catálogo de servicios, lista de espera y directorio de clientes."
+      },
+      "kind": "react_tsx",
+      "path": "blueprints/booking-clinic-scheduler/App.tsx",
+      "manifestPath": "blueprints/booking-clinic-scheduler/manifest.json",
+      "hasCustomizationGuide": true,
+      "hasCompanyConfig": true,
+      "modules": [
+        "schedule",
+        "appointments",
+        "waitlist",
+        "services",
+        "providers",
+        "clients"
+      ],
+      "dbTables": [
+        "clinic"
+      ],
+      "connectors": [
+        "gmail",
+        "google_calendar",
+        "outlook",
+        "stripe"
+      ],
+      "companyBrain": true,
+      "locales": [
+        "en",
+        "es"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "lines": 2040,
+      "bytes": 70560
+    },
+    {
+      "slug": "cfo-cashflow-invoice-radar",
+      "category": "finance",
+      "industries": [
+        "finance teams",
+        "accounting firms",
+        "distributors"
+      ],
+      "title": {
+        "en": "Cashflow Forecast & Invoice Radar",
+        "es": "Proyección de Flujo de Caja y Facturas"
+      },
+      "description": {
+        "en": "13-week rolling cash forecast with scenario sliders, AR/AP aging drill-down, internal invoice approvals, and Odoo/Stripe/Sheets sync.",
+        "es": "Proyección de caja a 13 semanas con simulador, cartera vencida, aprobaciones internas y sincronización con Odoo, Stripe y hojas de cálculo."
+      },
+      "kind": "react_tsx",
+      "path": "blueprints/cfo-cashflow-invoice-radar/App.tsx",
+      "manifestPath": "blueprints/cfo-cashflow-invoice-radar/manifest.json",
+      "hasCustomizationGuide": false,
+      "hasCompanyConfig": false,
+      "modules": [
+        "forecast",
+        "aging",
+        "approvals",
+        "scenarios"
+      ],
+      "dbTables": [
+        "approvals"
+      ],
+      "connectors": [
+        "gmail",
+        "google_sheets",
+        "microsoft_excel",
+        "odoo",
+        "outlook",
+        "stripe"
+      ],
+      "companyBrain": false,
+      "locales": [
+        "en",
+        "es"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "lines": 1026,
+      "bytes": 40801
+    },
+    {
+      "slug": "company-brain-onboarding-portal",
+      "category": "hr",
+      "industries": [
+        "distributed teams",
+        "hr",
+        "it service desks"
+      ],
+      "title": {
+        "en": "Company Brain & Onboarding Portal",
+        "es": "Portal de Conocimiento e Incorporación"
+      },
+      "description": {
+        "en": "Cited Company Brain search, personal 30-day onboarding checklists, connector readiness, and shared IT/HR intake queue.",
+        "es": "Búsqueda citada en Cerebro de la Empresa, plan personal de 30 días, estado de conexiones y solicitudes de TI y RR. HH."
+      },
+      "kind": "react_tsx",
+      "path": "blueprints/company-brain-onboarding-portal/App.tsx",
+      "manifestPath": "blueprints/company-brain-onboarding-portal/manifest.json",
+      "hasCustomizationGuide": false,
+      "hasCompanyConfig": false,
+      "modules": [
+        "search",
+        "checklist",
+        "tools",
+        "requests"
+      ],
+      "dbTables": [],
+      "connectors": [
+        "google_drive",
+        "sharepoint",
+        "slack"
+      ],
+      "companyBrain": true,
+      "locales": [
+        "en",
+        "es"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "lines": 1192,
+      "bytes": 45246
+    },
+    {
+      "slug": "contracts-compliance-vault",
+      "category": "legal",
+      "industries": [
+        "legal ops",
+        "procurement",
+        "finance",
+        "compliance"
+      ],
+      "title": {
+        "en": "Contracts & Compliance Vault",
+        "es": "Bóveda de Contratos y Cumplimiento"
+      },
+      "description": {
+        "en": "Contract registry, renewal alerts, compliance obligations, review workflows, and policy search.",
+        "es": "Registro de contratos, alertas de renovación, obligaciones de cumplimiento, revisiones y búsqueda de políticas."
+      },
+      "kind": "react_tsx",
+      "path": "blueprints/contracts-compliance-vault/App.tsx",
+      "manifestPath": "blueprints/contracts-compliance-vault/manifest.json",
+      "hasCustomizationGuide": true,
+      "hasCompanyConfig": true,
+      "modules": [
+        "contracts",
+        "obligations",
+        "reviews",
+        "renewals",
+        "research"
+      ],
+      "dbTables": [
+        "contracts"
+      ],
+      "connectors": [],
+      "companyBrain": true,
+      "locales": [
+        "en",
+        "es"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "lines": 1910,
+      "bytes": 67986
+    },
+    {
+      "slug": "ecommerce-command-center",
+      "category": "ecommerce",
+      "industries": [
+        "dtc retail",
+        "marketplace sellers",
+        "omnichannel"
+      ],
+      "title": {
+        "en": "E-Commerce Command Center",
+        "es": "Centro de Control E-Commerce"
+      },
+      "description": {
+        "en": "Multi-channel orders (Shopify, Mercado Libre, Stripe), stock cover, refund/dispute tracker, shared restock checklist, and margin simulator.",
+        "es": "Pedidos multicanal (Shopify, Mercado Libre, Stripe), cobertura de stock, reembolsos, lista de reabastecimiento y simulador de margen."
+      },
+      "kind": "react_tsx",
+      "path": "blueprints/ecommerce-command-center/App.tsx",
+      "manifestPath": "blueprints/ecommerce-command-center/manifest.json",
+      "hasCustomizationGuide": false,
+      "hasCompanyConfig": false,
+      "modules": [
+        "overview",
+        "orders",
+        "inventory",
+        "restock",
+        "simulator"
+      ],
+      "dbTables": [
+        "restocks"
+      ],
+      "connectors": [
+        "mercado_libre",
+        "shopify",
+        "stripe"
+      ],
+      "companyBrain": false,
+      "locales": [
+        "en",
+        "es"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "lines": 1005,
+      "bytes": 40476
+    },
+    {
+      "slug": "interactive-quote-proposal-builder",
+      "category": "sales",
+      "industries": [
+        "b2b services",
+        "agencies",
+        "retail rollouts",
+        "wholesale"
+      ],
+      "title": {
+        "en": "Quote & Proposal Builder",
+        "es": "Cotizador y Generador de Propuestas"
+      },
+      "description": {
+        "en": "Interactive package & add-on pricing with automatic volume tiers, internal margin guardrails, printable client view, and saved proposals.",
+        "es": "Cotizador interactivo con paquetes, extras, descuentos por volumen, control de márgenes, vista de cliente imprimible y propuestas guardadas."
+      },
+      "kind": "react_tsx",
+      "path": "blueprints/interactive-quote-proposal-builder/App.tsx",
+      "manifestPath": "blueprints/interactive-quote-proposal-builder/manifest.json",
+      "hasCustomizationGuide": false,
+      "hasCompanyConfig": false,
+      "modules": [
+        "builder",
+        "catalog",
+        "client-view",
+        "proposals"
+      ],
+      "dbTables": [
+        "proposals"
+      ],
+      "connectors": [
+        "stripe"
+      ],
+      "companyBrain": false,
+      "locales": [
+        "en",
+        "es"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "lines": 818,
+      "bytes": 33670
+    },
+    {
+      "slug": "marketing-campaign-roas-hub",
+      "category": "marketing",
+      "industries": [
+        "performance agencies",
+        "dtc brands",
+        "growth teams"
+      ],
+      "title": {
+        "en": "Marketing Campaigns & ROAS Hub",
+        "es": "Centro de Campañas y ROAS"
+      },
+      "description": {
+        "en": "Multi-channel campaign planner, budget allocator, ROAS simulator, trend charts, and attribution log.",
+        "es": "Planificador multicanal de campañas, presupuestos, simulador de ROAS, tendencias y seguimiento de conversiones."
+      },
+      "kind": "react_tsx",
+      "path": "blueprints/marketing-campaign-roas-hub/App.tsx",
+      "manifestPath": "blueprints/marketing-campaign-roas-hub/manifest.json",
+      "hasCustomizationGuide": true,
+      "hasCompanyConfig": true,
+      "modules": [
+        "overview",
+        "planner",
+        "simulator",
+        "trends",
+        "campaigns"
+      ],
+      "dbTables": [
+        "marketing"
+      ],
+      "connectors": [],
+      "companyBrain": true,
+      "locales": [
+        "en",
+        "es"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "lines": 2156,
+      "bytes": 77599
+    },
+    {
+      "slug": "mist-erp",
+      "category": "erp",
+      "industries": [
+        "wholesale",
+        "manufacturing",
+        "multi-site retail",
+        "distribution"
+      ],
+      "title": {
+        "en": "Business ERP",
+        "es": "ERP de Operaciones"
+      },
+      "description": {
+        "en": "Eight-module business ERP covering sales/AR, purchasing/AP, inventory, accounting/cashflow, CRM/projects, team expenses, and settings.",
+        "es": "ERP empresarial de ocho módulos: ventas, compras, inventario, contabilidad, CRM/proyectos, gastos de equipo y configuración."
+      },
+      "kind": "react_tsx",
+      "path": "blueprints/mist-erp/App.tsx",
+      "manifestPath": "blueprints/mist-erp/manifest.json",
+      "hasCustomizationGuide": true,
+      "hasCompanyConfig": true,
+      "modules": [
+        "overview",
+        "sales",
+        "purchasing",
+        "inventory",
+        "accounting",
+        "crm",
+        "team",
+        "settings"
+      ],
+      "dbTables": [
+        "erp_directory_*",
+        "erp_documents_*",
+        "erp_ledger_*",
+        "erp_movements_*",
+        "erp_workspace"
+      ],
+      "connectors": [
+        "gmail",
+        "google_sheets",
+        "mercado_libre",
+        "microsoft_excel",
+        "odoo",
+        "outlook",
+        "shopify",
+        "stripe"
+      ],
+      "companyBrain": true,
+      "locales": [
+        "en",
+        "es"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "lines": 3667,
+      "bytes": 134086
+    },
+    {
+      "slug": "recruiting-ats-hiring",
+      "category": "hr",
+      "industries": [
+        "recruiting agencies",
+        "hr teams",
+        "growing companies"
+      ],
+      "title": {
+        "en": "Recruiting & Hiring ATS",
+        "es": "Reclutamiento y Selección (ATS)"
+      },
+      "description": {
+        "en": "Job requisitions, candidate pipeline, interview scheduling, scorecards, and hiring velocity metrics.",
+        "es": "Vacantes, pipeline de candidatos, entrevistas, evaluaciones y métricas de contratación."
+      },
+      "kind": "react_tsx",
+      "path": "blueprints/recruiting-ats-hiring/App.tsx",
+      "manifestPath": "blueprints/recruiting-ats-hiring/manifest.json",
+      "hasCustomizationGuide": true,
+      "hasCompanyConfig": true,
+      "modules": [
+        "pipeline",
+        "jobs",
+        "candidates",
+        "interviews",
+        "scorecards"
+      ],
+      "dbTables": [
+        "hiring"
+      ],
+      "connectors": [],
+      "companyBrain": true,
+      "locales": [
+        "en",
+        "es"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "lines": 1885,
+      "bytes": 68118
+    },
+    {
+      "slug": "support-helpdesk-ticketing",
+      "category": "support",
+      "industries": [
+        "saas",
+        "customer care",
+        "internal IT",
+        "ecommerce"
+      ],
+      "title": {
+        "en": "Customer Support & SLA Helpdesk",
+        "es": "Mesa de Ayuda y Tickets SLA"
+      },
+      "description": {
+        "en": "Shared ticket queue, SLA timers, threaded replies, macros, and support analytics.",
+        "es": "Cola compartida de tickets, temporizadores SLA, conversaciones, respuestas rápidas y analítica de soporte."
+      },
+      "kind": "react_tsx",
+      "path": "blueprints/support-helpdesk-ticketing/App.tsx",
+      "manifestPath": "blueprints/support-helpdesk-ticketing/manifest.json",
+      "hasCustomizationGuide": true,
+      "hasCompanyConfig": true,
+      "modules": [
+        "queue",
+        "tickets",
+        "conversation",
+        "analytics",
+        "directory"
+      ],
+      "dbTables": [
+        "tickets"
+      ],
+      "connectors": [
+        "gmail",
+        "notion",
+        "outlook",
+        "shopify",
+        "slack",
+        "stripe"
+      ],
+      "companyBrain": true,
+      "locales": [
+        "en",
+        "es"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "lines": 1885,
+      "bytes": 66719
+    },
+    {
+      "slug": "team-projects-workspace",
+      "category": "projects",
+      "industries": [
+        "product teams",
+        "agencies",
+        "software",
+        "operations"
+      ],
+      "title": {
+        "en": "Team Projects Workspace",
+        "es": "Espacio de Proyectos de Equipo"
+      },
+      "description": {
+        "en": "Kanban board, task list, timeline/calendar, team discussions, recurring check-ins, and document hub with Mist DB persistence.",
+        "es": "Tablero Kanban, lista de tareas, calendario, discusiones, check-ins y centro de documentos con persistencia en Mist DB."
+      },
+      "kind": "react_tsx",
+      "path": "blueprints/team-projects-workspace/App.tsx",
+      "manifestPath": "blueprints/team-projects-workspace/manifest.json",
+      "hasCustomizationGuide": true,
+      "hasCompanyConfig": true,
+      "modules": [
+        "board",
+        "list",
+        "calendar",
+        "messages",
+        "checkins",
+        "docs",
+        "projects",
+        "people",
+        "settings"
+      ],
+      "dbTables": [
+        "cards",
+        "checkins",
+        "columns",
+        "comments",
+        "links",
+        "posts",
+        "projects"
+      ],
+      "connectors": [],
+      "companyBrain": true,
+      "locales": [
+        "en",
+        "es"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "lines": 4528,
+      "bytes": 123085
+    },
+    {
+      "slug": "warehouse-logistics-tms",
+      "category": "logistics",
+      "industries": [
+        "3PL",
+        "freight",
+        "warehousing",
+        "distribution"
+      ],
+      "title": {
+        "en": "Warehouse & Shipment Tracker (TMS/WMS)",
+        "es": "Logística, Almacén y Envíos (TMS/WMS)"
+      },
+      "description": {
+        "en": "Shipment board, carrier dispatch, route stops, stock receipts/movements, and dock status.",
+        "es": "Tablero de envíos, despacho de transportistas, paradas, entradas/salidas de inventario y estado de almacén."
+      },
+      "kind": "react_tsx",
+      "path": "blueprints/warehouse-logistics-tms/App.tsx",
+      "manifestPath": "blueprints/warehouse-logistics-tms/manifest.json",
+      "hasCustomizationGuide": true,
+      "hasCompanyConfig": true,
+      "modules": [
+        "shipments",
+        "dispatch",
+        "inventory",
+        "carriers",
+        "stops"
+      ],
+      "dbTables": [
+        "freight"
+      ],
+      "connectors": [
+        "gmail",
+        "google_sheets",
+        "microsoft_excel",
+        "odoo",
+        "outlook",
+        "slack"
+      ],
+      "companyBrain": true,
+      "locales": [
+        "en",
+        "es"
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "lines": 1853,
+      "bytes": 63930
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "slug": "warehouse-logistics-tms",
+  "version": 1,
+  "kind": "react_tsx",
+  "entry": "App.tsx",
+  "category": "logistics",
+  "industries": [
+    "3PL",
+    "freight",
+    "warehousing",
+    "distribution"
+  ],
+  "title": {
+    "en": "Warehouse & Shipment Tracker (TMS/WMS)",
+    "es": "Logística, Almacén y Envíos (TMS/WMS)"
+  },
+  "description": {
+    "en": "Shipment board, carrier dispatch, route stops, stock receipts/movements, and dock status.",
+    "es": "Tablero de envíos, despacho de transportistas, paradas, entradas/salidas de inventario y estado de almacén."
+  },
+  "locales": [
+    "en",
+    "es"
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "modules": [
+    "shipments",
+    "dispatch",
+    "inventory",
+    "carriers",
+    "stops"
+  ],
+  "hasCompanyConfig": true,
+  "dbTables": [
+    "freight"
+  ],
+  "connectors": [
+    "gmail",
+    "google_sheets",
+    "microsoft_excel",
+    "odoo",
+    "outlook",
+    "slack"
+  ],
+  "companyBrain": true,
+  "lines": 1853,
+  "bytes": 63930,
+  "screenshots": {
+    "desktop-dark": "screenshots/desktop-dark.png",
+    "desktop-light": "screenshots/desktop-light.png",
+    "mobile-dark": "screenshots/mobile-dark.png",
+    "mobile-light": "screenshots/mobile-light.png"
+  },
+  "outline": [
+    {
+      "line": 6,
+      "kind": "config",
+      "name": "COMPANY_CONFIG"
+    },
+    {
+      "line": 375,
+      "kind": "component",
+      "name": "IconButton"
+    },
+    {
+      "line": 399,
+      "kind": "component",
+      "name": "Modal"
+    },
+    {
+      "line": 440,
+      "kind": "component",
+      "name": "Editor"
+    },
+    {
+      "line": 525,
+      "kind": "component",
+      "name": "SearchBox"
+    },
+    {
+      "line": 556,
+      "kind": "component",
+      "name": "Avatar"
+    },
+    {
+      "line": 563,
+      "kind": "component",
+      "name": "Stats"
+    },
+    {
+      "line": 581,
+      "kind": "component",
+      "name": "Lookup"
+    },
+    {
+      "line": 704,
+      "kind": "component",
+      "name": "Shell"
+    },
+    {
+      "line": 1080,
+      "kind": "component",
+      "name": "Forms"
+    },
+    {
+      "line": 1245,
+      "kind": "component",
+      "name": "ShipmentDetail"
+    },
+    {
+      "line": 1365,
+      "kind": "component",
+      "name": "StockLog"
+    },
+    {
+      "line": 1427,
+      "kind": "component",
+      "name": "FreightCard"
+    },
+    {
+      "line": 1453,
+      "kind": "entrypoint",
+      "name": "App"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "slug": "mist-erp",
+  "version": 1,
+  "kind": "react_tsx",
+  "entry": "App.tsx",
+  "category": "erp",
+  "industries": [
+    "wholesale",
+    "manufacturing",
+    "multi-site retail",
+    "distribution"
+  ],
+  "title": {
+    "en": "Business ERP",
+    "es": "ERP de Operaciones"
+  },
+  "description": {
+    "en": "Eight-module business ERP covering sales/AR, purchasing/AP, inventory, accounting/cashflow, CRM/projects, team expenses, and settings.",
+    "es": "ERP empresarial de ocho módulos: ventas, compras, inventario, contabilidad, CRM/proyectos, gastos de equipo y configuración."
+  },
+  "locales": [
+    "en",
+    "es"
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "modules": [
+    "overview",
+    "sales",
+    "purchasing",
+    "inventory",
+    "accounting",
+    "crm",
+    "team",
+    "settings"
+  ],
+  "hasCompanyConfig": true,
+  "dbTables": [
+    "erp_directory_*",
+    "erp_documents_*",
+    "erp_ledger_*",
+    "erp_movements_*",
+    "erp_workspace"
+  ],
+  "connectors": [
+    "gmail",
+    "google_sheets",
+    "mercado_libre",
+    "microsoft_excel",
+    "odoo",
+    "outlook",
+    "shopify",
+    "stripe"
+  ],
+  "companyBrain": true,
+  "lines": 3667,
+  "bytes": 134086,
+  "screenshots": {
+    "accounting-dark": "screenshots/accounting-dark.png",
+    "accounting-light": "screenshots/accounting-light.png",
+    "crm-dark": "screenshots/crm-dark.png",
+    "crm-light": "screenshots/crm-light.png",
+    "foldable-light": "screenshots/foldable-light.png",
+    "inventory-dark": "screenshots/inventory-dark.png",
+    "inventory-light": "screenshots/inventory-light.png",
+    "invoice-light": "screenshots/invoice-light.png",
+    "mobile-dark": "screenshots/mobile-dark.png",
+    "mobile-light": "screenshots/mobile-light.png",
+    "overview-dark": "screenshots/overview-dark.png",
+    "overview-light": "screenshots/overview-light.png",
+    "purchasing-dark": "screenshots/purchasing-dark.png",
+    "purchasing-light": "screenshots/purchasing-light.png",
+    "sales-dark": "screenshots/sales-dark.png",
+    "sales-light": "screenshots/sales-light.png",
+    "settings-dark": "screenshots/settings-dark.png",
+    "settings-light": "screenshots/settings-light.png",
+    "team-dark": "screenshots/team-dark.png",
+    "team-light": "screenshots/team-light.png"
+  },
+  "outline": [
+    {
+      "line": 49,
+      "kind": "config",
+      "name": "COMPANY_CONFIG"
+    },
+    {
+      "line": 1081,
+      "kind": "component",
+      "name": "IconButton"
+    },
+    {
+      "line": 1096,
+      "kind": "component",
+      "name": "Modal"
+    },
+    {
+      "line": 1153,
+      "kind": "component",
+      "name": "Chart"
+    },
+    {
+      "line": 1228,
+      "kind": "component",
+      "name": "Metric"
+    },
+    {
+      "line": 1264,
+      "kind": "component",
+      "name": "Avatar"
+    },
+    {
+      "line": 1294,
+      "kind": "entrypoint",
+      "name": "App"
+    }
+  ]
+}

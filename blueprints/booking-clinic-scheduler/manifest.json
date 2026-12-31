@@ -1,0 +1,138 @@
+{
+  "slug": "booking-clinic-scheduler",
+  "version": 1,
+  "kind": "react_tsx",
+  "entry": "App.tsx",
+  "category": "scheduling",
+  "industries": [
+    "clinics",
+    "salons",
+    "field services",
+    "consulting"
+  ],
+  "title": {
+    "en": "Appointments & Services Scheduler",
+    "es": "Agenda de Citas y Servicios"
+  },
+  "description": {
+    "en": "Multi-provider day/week calendar, booking intake, service catalog, waitlist, and client directory.",
+    "es": "Calendario multi-proveedor, registro de citas, catálogo de servicios, lista de espera y directorio de clientes."
+  },
+  "locales": [
+    "en",
+    "es"
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "modules": [
+    "schedule",
+    "appointments",
+    "waitlist",
+    "services",
+    "providers",
+    "clients"
+  ],
+  "hasCompanyConfig": true,
+  "dbTables": [
+    "clinic"
+  ],
+  "connectors": [
+    "gmail",
+    "google_calendar",
+    "outlook",
+    "stripe"
+  ],
+  "companyBrain": true,
+  "lines": 2040,
+  "bytes": 70560,
+  "screenshots": {
+    "desktop-dark": "screenshots/desktop-dark.png",
+    "desktop-light": "screenshots/desktop-light.png",
+    "mobile-dark": "screenshots/mobile-dark.png",
+    "mobile-light": "screenshots/mobile-light.png"
+  },
+  "outline": [
+    {
+      "line": 6,
+      "kind": "config",
+      "name": "COMPANY_CONFIG"
+    },
+    {
+      "line": 360,
+      "kind": "component",
+      "name": "IconButton"
+    },
+    {
+      "line": 384,
+      "kind": "component",
+      "name": "Modal"
+    },
+    {
+      "line": 425,
+      "kind": "component",
+      "name": "Editor"
+    },
+    {
+      "line": 510,
+      "kind": "component",
+      "name": "SearchBox"
+    },
+    {
+      "line": 541,
+      "kind": "component",
+      "name": "Avatar"
+    },
+    {
+      "line": 548,
+      "kind": "component",
+      "name": "Stats"
+    },
+    {
+      "line": 566,
+      "kind": "component",
+      "name": "Lookup"
+    },
+    {
+      "line": 689,
+      "kind": "component",
+      "name": "Shell"
+    },
+    {
+      "line": 1053,
+      "kind": "component",
+      "name": "AppointmentForm"
+    },
+    {
+      "line": 1215,
+      "kind": "component",
+      "name": "CatalogForm"
+    },
+    {
+      "line": 1302,
+      "kind": "component",
+      "name": "VisitDialog"
+    },
+    {
+      "line": 1432,
+      "kind": "component",
+      "name": "Directory"
+    },
+    {
+      "line": 1528,
+      "kind": "component",
+      "name": "EventCard"
+    },
+    {
+      "line": 1565,
+      "kind": "component",
+      "name": "DayGrid"
+    },
+    {
+      "line": 1650,
+      "kind": "entrypoint",
+      "name": "App"
+    }
+  ]
+}

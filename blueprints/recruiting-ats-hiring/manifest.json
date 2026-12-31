@@ -1,0 +1,121 @@
+{
+  "slug": "recruiting-ats-hiring",
+  "version": 1,
+  "kind": "react_tsx",
+  "entry": "App.tsx",
+  "category": "hr",
+  "industries": [
+    "recruiting agencies",
+    "hr teams",
+    "growing companies"
+  ],
+  "title": {
+    "en": "Recruiting & Hiring ATS",
+    "es": "Reclutamiento y Selección (ATS)"
+  },
+  "description": {
+    "en": "Job requisitions, candidate pipeline, interview scheduling, scorecards, and hiring velocity metrics.",
+    "es": "Vacantes, pipeline de candidatos, entrevistas, evaluaciones y métricas de contratación."
+  },
+  "locales": [
+    "en",
+    "es"
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "modules": [
+    "pipeline",
+    "jobs",
+    "candidates",
+    "interviews",
+    "scorecards"
+  ],
+  "hasCompanyConfig": true,
+  "dbTables": [
+    "hiring"
+  ],
+  "connectors": [],
+  "companyBrain": true,
+  "lines": 1885,
+  "bytes": 68118,
+  "screenshots": {
+    "desktop-dark": "screenshots/desktop-dark.png",
+    "desktop-light": "screenshots/desktop-light.png",
+    "mobile-dark": "screenshots/mobile-dark.png",
+    "mobile-light": "screenshots/mobile-light.png"
+  },
+  "outline": [
+    {
+      "line": 50,
+      "kind": "config",
+      "name": "COMPANY_CONFIG"
+    },
+    {
+      "line": 282,
+      "kind": "component",
+      "name": "Related"
+    },
+    {
+      "line": 304,
+      "kind": "component",
+      "name": "Screen"
+    },
+    {
+      "line": 866,
+      "kind": "component",
+      "name": "Modal"
+    },
+    {
+      "line": 902,
+      "kind": "component",
+      "name": "Editor"
+    },
+    {
+      "line": 1032,
+      "kind": "component",
+      "name": "Research"
+    },
+    {
+      "line": 1146,
+      "kind": "component",
+      "name": "Empty"
+    },
+    {
+      "line": 1149,
+      "kind": "component",
+      "name": "Add"
+    },
+    {
+      "line": 1167,
+      "kind": "component",
+      "name": "SearchBox"
+    },
+    {
+      "line": 1189,
+      "kind": "component",
+      "name": "Dot"
+    },
+    {
+      "line": 1192,
+      "kind": "component",
+      "name": "Avatar"
+    },
+    {
+      "line": 1212,
+      "kind": "component",
+      "name": "Metrics"
+    },
+    {
+      "line": 1229,
+      "kind": "component",
+      "name": "Directory"
+    },
+    {
+      "line": 1402,
+      "kind": "entrypoint",
+      "name": "App"
+    }
+  ]
+}

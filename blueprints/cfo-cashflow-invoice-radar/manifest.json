@@ -1,0 +1,72 @@
+{
+  "slug": "cfo-cashflow-invoice-radar",
+  "version": 1,
+  "kind": "react_tsx",
+  "entry": "App.tsx",
+  "category": "finance",
+  "industries": [
+    "finance teams",
+    "accounting firms",
+    "distributors"
+  ],
+  "title": {
+    "en": "Cashflow Forecast & Invoice Radar",
+    "es": "Proyección de Flujo de Caja y Facturas"
+  },
+  "description": {
+    "en": "13-week rolling cash forecast with scenario sliders, AR/AP aging drill-down, internal invoice approvals, and Odoo/Stripe/Sheets sync.",
+    "es": "Proyección de caja a 13 semanas con simulador, cartera vencida, aprobaciones internas y sincronización con Odoo, Stripe y hojas de cálculo."
+  },
+  "locales": [
+    "en",
+    "es"
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "modules": [
+    "forecast",
+    "aging",
+    "approvals",
+    "scenarios"
+  ],
+  "hasCompanyConfig": false,
+  "dbTables": [
+    "approvals"
+  ],
+  "connectors": [
+    "gmail",
+    "google_sheets",
+    "microsoft_excel",
+    "odoo",
+    "outlook",
+    "stripe"
+  ],
+  "companyBrain": false,
+  "lines": 1026,
+  "bytes": 40801,
+  "screenshots": {
+    "desktop-dark": "screenshots/desktop-dark.png",
+    "desktop-light": "screenshots/desktop-light.png",
+    "mobile-dark": "screenshots/mobile-dark.png",
+    "mobile-light": "screenshots/mobile-light.png"
+  },
+  "outline": [
+    {
+      "line": 40,
+      "kind": "component",
+      "name": "ThemeButton"
+    },
+    {
+      "line": 156,
+      "kind": "component",
+      "name": "Slider"
+    },
+    {
+      "line": 420,
+      "kind": "entrypoint",
+      "name": "Cashflow"
+    }
+  ]
+}

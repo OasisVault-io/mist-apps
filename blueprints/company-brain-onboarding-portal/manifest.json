@@ -1,0 +1,92 @@
+{
+  "slug": "company-brain-onboarding-portal",
+  "version": 1,
+  "kind": "react_tsx",
+  "entry": "App.tsx",
+  "category": "hr",
+  "industries": [
+    "distributed teams",
+    "hr",
+    "it service desks"
+  ],
+  "title": {
+    "en": "Company Brain & Onboarding Portal",
+    "es": "Portal de Conocimiento e Incorporación"
+  },
+  "description": {
+    "en": "Cited Company Brain search, personal 30-day onboarding checklists, connector readiness, and shared IT/HR intake queue.",
+    "es": "Búsqueda citada en Cerebro de la Empresa, plan personal de 30 días, estado de conexiones y solicitudes de TI y RR. HH."
+  },
+  "locales": [
+    "en",
+    "es"
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "modules": [
+    "search",
+    "checklist",
+    "tools",
+    "requests"
+  ],
+  "hasCompanyConfig": false,
+  "dbTables": [],
+  "connectors": [
+    "google_drive",
+    "sharepoint",
+    "slack"
+  ],
+  "companyBrain": true,
+  "lines": 1192,
+  "bytes": 45246,
+  "screenshots": {
+    "desktop-dark": "screenshots/desktop-dark.png",
+    "desktop-light": "screenshots/desktop-light.png",
+    "mobile-dark": "screenshots/mobile-dark.png",
+    "mobile-light": "screenshots/mobile-light.png"
+  },
+  "outline": [
+    {
+      "line": 57,
+      "kind": "component",
+      "name": "Link"
+    },
+    {
+      "line": 170,
+      "kind": "component",
+      "name": "Toolbar"
+    },
+    {
+      "line": 249,
+      "kind": "component",
+      "name": "Drawer"
+    },
+    {
+      "line": 366,
+      "kind": "component",
+      "name": "Access"
+    },
+    {
+      "line": 529,
+      "kind": "component",
+      "name": "Checklist"
+    },
+    {
+      "line": 673,
+      "kind": "component",
+      "name": "Landscape"
+    },
+    {
+      "line": 845,
+      "kind": "component",
+      "name": "Requests"
+    },
+    {
+      "line": 887,
+      "kind": "entrypoint",
+      "name": "Brain"
+    }
+  ]
+}

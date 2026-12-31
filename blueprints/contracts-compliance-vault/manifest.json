@@ -1,0 +1,122 @@
+{
+  "slug": "contracts-compliance-vault",
+  "version": 1,
+  "kind": "react_tsx",
+  "entry": "App.tsx",
+  "category": "legal",
+  "industries": [
+    "legal ops",
+    "procurement",
+    "finance",
+    "compliance"
+  ],
+  "title": {
+    "en": "Contracts & Compliance Vault",
+    "es": "Bóveda de Contratos y Cumplimiento"
+  },
+  "description": {
+    "en": "Contract registry, renewal alerts, compliance obligations, review workflows, and policy search.",
+    "es": "Registro de contratos, alertas de renovación, obligaciones de cumplimiento, revisiones y búsqueda de políticas."
+  },
+  "locales": [
+    "en",
+    "es"
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "modules": [
+    "contracts",
+    "obligations",
+    "reviews",
+    "renewals",
+    "research"
+  ],
+  "hasCompanyConfig": true,
+  "dbTables": [
+    "contracts"
+  ],
+  "connectors": [],
+  "companyBrain": true,
+  "lines": 1910,
+  "bytes": 67986,
+  "screenshots": {
+    "desktop-dark": "screenshots/desktop-dark.png",
+    "desktop-light": "screenshots/desktop-light.png",
+    "mobile-dark": "screenshots/mobile-dark.png",
+    "mobile-light": "screenshots/mobile-light.png"
+  },
+  "outline": [
+    {
+      "line": 47,
+      "kind": "config",
+      "name": "COMPANY_CONFIG"
+    },
+    {
+      "line": 262,
+      "kind": "component",
+      "name": "Related"
+    },
+    {
+      "line": 276,
+      "kind": "component",
+      "name": "Screen"
+    },
+    {
+      "line": 889,
+      "kind": "component",
+      "name": "Modal"
+    },
+    {
+      "line": 925,
+      "kind": "component",
+      "name": "Editor"
+    },
+    {
+      "line": 1055,
+      "kind": "component",
+      "name": "Research"
+    },
+    {
+      "line": 1171,
+      "kind": "component",
+      "name": "Empty"
+    },
+    {
+      "line": 1174,
+      "kind": "component",
+      "name": "Add"
+    },
+    {
+      "line": 1192,
+      "kind": "component",
+      "name": "SearchBox"
+    },
+    {
+      "line": 1214,
+      "kind": "component",
+      "name": "Dot"
+    },
+    {
+      "line": 1217,
+      "kind": "component",
+      "name": "Avatar"
+    },
+    {
+      "line": 1237,
+      "kind": "component",
+      "name": "Metrics"
+    },
+    {
+      "line": 1254,
+      "kind": "component",
+      "name": "Directory"
+    },
+    {
+      "line": 1427,
+      "kind": "entrypoint",
+      "name": "App"
+    }
+  ]
+}

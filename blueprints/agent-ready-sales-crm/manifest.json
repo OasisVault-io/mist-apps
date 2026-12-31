@@ -1,0 +1,109 @@
+{
+  "slug": "agent-ready-sales-crm",
+  "version": 1,
+  "kind": "react_tsx",
+  "entry": "App.tsx",
+  "category": "crm",
+  "industries": [
+    "b2b sales",
+    "brokerages",
+    "account teams"
+  ],
+  "title": {
+    "en": "Sales Pipeline CRM",
+    "es": "CRM de Pipeline Comercial"
+  },
+  "description": {
+    "en": "Interactive deal pipeline, conversion funnel, activity log, weighted forecast, and Gmail/Outlook/Calendar/Zoho/Sheets sync.",
+    "es": "Pipeline interactivo de oportunidades, embudo de conversión, bitácora, pronóstico y sincronización con correo, calendario y CRM."
+  },
+  "locales": [
+    "en",
+    "es"
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "modules": [
+    "pipeline",
+    "deals",
+    "conversion",
+    "activity"
+  ],
+  "hasCompanyConfig": false,
+  "dbTables": [],
+  "connectors": [
+    "gmail",
+    "google_calendar",
+    "google_sheets",
+    "outlook",
+    "zoho"
+  ],
+  "companyBrain": true,
+  "lines": 1408,
+  "bytes": 52351,
+  "screenshots": {
+    "desktop-dark": "screenshots/desktop-dark.png",
+    "desktop-light": "screenshots/desktop-light.png",
+    "mobile-dark": "screenshots/mobile-dark.png",
+    "mobile-light": "screenshots/mobile-light.png"
+  },
+  "outline": [
+    {
+      "line": 53,
+      "kind": "component",
+      "name": "Link"
+    },
+    {
+      "line": 166,
+      "kind": "component",
+      "name": "Toolbar"
+    },
+    {
+      "line": 245,
+      "kind": "component",
+      "name": "Drawer"
+    },
+    {
+      "line": 362,
+      "kind": "component",
+      "name": "Access"
+    },
+    {
+      "line": 520,
+      "kind": "component",
+      "name": "Mark"
+    },
+    {
+      "line": 576,
+      "kind": "component",
+      "name": "Score"
+    },
+    {
+      "line": 698,
+      "kind": "component",
+      "name": "Log"
+    },
+    {
+      "line": 725,
+      "kind": "component",
+      "name": "DealActivity"
+    },
+    {
+      "line": 749,
+      "kind": "component",
+      "name": "Summary"
+    },
+    {
+      "line": 807,
+      "kind": "component",
+      "name": "Conversion"
+    },
+    {
+      "line": 846,
+      "kind": "entrypoint",
+      "name": "Sales"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "slug": "marketing-campaign-roas-hub",
+  "version": 1,
+  "kind": "react_tsx",
+  "entry": "App.tsx",
+  "category": "marketing",
+  "industries": [
+    "performance agencies",
+    "dtc brands",
+    "growth teams"
+  ],
+  "title": {
+    "en": "Marketing Campaigns & ROAS Hub",
+    "es": "Centro de Campañas y ROAS"
+  },
+  "description": {
+    "en": "Multi-channel campaign planner, budget allocator, ROAS simulator, trend charts, and attribution log.",
+    "es": "Planificador multicanal de campañas, presupuestos, simulador de ROAS, tendencias y seguimiento de conversiones."
+  },
+  "locales": [
+    "en",
+    "es"
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "modules": [
+    "overview",
+    "planner",
+    "simulator",
+    "trends",
+    "campaigns"
+  ],
+  "hasCompanyConfig": true,
+  "dbTables": [
+    "marketing"
+  ],
+  "connectors": [],
+  "companyBrain": true,
+  "lines": 2156,
+  "bytes": 77599,
+  "screenshots": {
+    "desktop-dark": "screenshots/desktop-dark.png",
+    "desktop-light": "screenshots/desktop-light.png",
+    "mobile-dark": "screenshots/mobile-dark.png",
+    "mobile-light": "screenshots/mobile-light.png"
+  },
+  "outline": [
+    {
+      "line": 51,
+      "kind": "config",
+      "name": "COMPANY_CONFIG"
+    },
+    {
+      "line": 266,
+      "kind": "component",
+      "name": "Channel"
+    },
+    {
+      "line": 276,
+      "kind": "component",
+      "name": "Related"
+    },
+    {
+      "line": 287,
+      "kind": "component",
+      "name": "Planner"
+    },
+    {
+      "line": 420,
+      "kind": "component",
+      "name": "Simulator"
+    },
+    {
+      "line": 525,
+      "kind": "component",
+      "name": "Trend"
+    },
+    {
+      "line": 694,
+      "kind": "component",
+      "name": "Screen"
+    },
+    {
+      "line": 1137,
+      "kind": "component",
+      "name": "Modal"
+    },
+    {
+      "line": 1173,
+      "kind": "component",
+      "name": "Editor"
+    },
+    {
+      "line": 1303,
+      "kind": "component",
+      "name": "Research"
+    },
+    {
+      "line": 1417,
+      "kind": "component",
+      "name": "Empty"
+    },
+    {
+      "line": 1420,
+      "kind": "component",
+      "name": "Add"
+    },
+    {
+      "line": 1438,
+      "kind": "component",
+      "name": "SearchBox"
+    },
+    {
+      "line": 1460,
+      "kind": "component",
+      "name": "Dot"
+    },
+    {
+      "line": 1463,
+      "kind": "component",
+      "name": "Avatar"
+    },
+    {
+      "line": 1483,
+      "kind": "component",
+      "name": "Metrics"
+    },
+    {
+      "line": 1500,
+      "kind": "component",
+      "name": "Directory"
+    },
+    {
+      "line": 1673,
+      "kind": "entrypoint",
+      "name": "App"
+    }
+  ]
+}
